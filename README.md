@@ -33,11 +33,10 @@ the emulator smoke test in CI described above, which is currently failing.
 
 ## Repo map
 
-- `app/`: the launcher source
+- `app/`: the launcher source (`app/src/main/assets/data-snapshot.json` is a sample snapshot for the GENESIS hub)
 - `BUILD.md`: build and install guide
 - `AGENT_BRIDGE.md`: the agent broadcast protocol
 - `v2-mockups/`, `v3-mockups/`: design notes and concept mockups (design targets, not screenshots of the current build)
-- `push_to_github.py`, `watch_build.py`: helper scripts for pushing and watching CI builds
 
 ## License
 
